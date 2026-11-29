@@ -21,11 +21,11 @@ Open Settings > Privacy & security > Microphone. Ensure Microphone access is on 
 
 ## Confirm the headset's microphone is enabled in Sound settings
 
-Right-click the speaker icon in the taskbar and choose Sound settings. Under Input, select your Bluetooth headset. If it's not listed, click Manage sound devices and check whether the headset microphone is disabled; enable it. Then open Device properties and set it as the default input. Result interpretation: if the headset appears only under Output, Windows is using the Hands-Free profile for output but not exposing the mic; proceed to the next check.
+Right-click the speaker icon in the taskbar and choose Sound settings. Under Input, select your Bluetooth headset. If it is not listed, click Manage sound devices and check whether the headset microphone is disabled; enable it. Then open Device properties and set it as the default input. Result interpretation: if the headset appears only under Output, do not assume the Hands-Free profile is missing; the version, driver, or exposed input endpoint may differ. Check the Input device list, the app's own audio settings, and Windows microphone permissions before re-pairing.
 
 ## Re-pair the headset to refresh both profiles
 
-Go to Settings > Bluetooth & devices. Remove the headset, then pair it again. During pairing, ensure both Headset and Hands-Free options are allowed. After reconnecting, return to Sound settings and confirm the microphone appears under Input. This is a common fix for **windows microphone not working bluetooth** issues where the mic profile fails to load.
+Go to Settings > Bluetooth & devices. Remove the headset, then pair it again. The pairing UI and available profiles vary by Windows version and headset; do not assume both Headset and Hands-Free options are always shown. After reconnecting, return to Sound settings and confirm the microphone appears under Input. This is a common fix for **windows microphone not working bluetooth** issues where the mic profile fails to load.
 
 ## Verification test
 
@@ -33,8 +33,4 @@ Open Settings > System > Sound > Input and speak; the input level bar should mov
 
 ## Rollback note
 
-If re-pairing causes new issues, remove the device and pair again, or use System Restore to revert recent changes. For guided help,
-
-![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).
+If re-pairing causes new issues, remove the device and pair again, or use System Restore to revert recent changes. For guided help, include the Windows version, headset model, whether the mic appears under Input, the app's audio settings, and the exact permission state in your request. [Ask for help](/#consult).
