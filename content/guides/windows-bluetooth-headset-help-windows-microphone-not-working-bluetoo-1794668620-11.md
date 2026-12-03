@@ -27,8 +27,6 @@ Open Voice Recorder (or Sound Recorder) and record 5 seconds. Play it back. If y
 
 If changes made things worse, use Settings > System > Sound > Manage sound devices to reset to your previous default input. In Device Manager, right-click the headset microphone and choose Properties > Driver > Roll Back Driver if available. If not, uninstall the device and restart to let Windows reinstall it.
 
-If the microphone still isn't available after these steps,
+If the microphone still isn't available after these steps, [ask for help](/#consult) for a guided diagnosis.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) for a guided diagnosis.

@@ -30,8 +30,6 @@ Play a local audio file for two minutes with the headset at normal volume. The f
 ## Rollback note
 If disabling power saving or rolling back the driver causes connection failures, reopen Device Manager and re-enable the power-saving checkbox or use Update driver to restore the previous version.
 
-If the stutter persists after these checks,
+If the stutter persists after these checks, [ask for help](/#consult).
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).

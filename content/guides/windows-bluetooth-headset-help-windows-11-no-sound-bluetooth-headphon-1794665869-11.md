@@ -31,8 +31,6 @@ Press Windows + R, type services.msc, and press Enter. Find "Bluetooth Audio Gat
 
 Play a short audio clip (e.g., a system sound). You should hear it through the headset. If still silent, disconnect and reconnect the headset in Settings > Bluetooth & devices. As a rollback, if you changed any default device settings, you can revert by selecting your previous output device in Sound settings.
 
-If the issue persists,
+If the issue persists, [ask for help](/#consult) for a guided diagnosis.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) for a guided diagnosis.

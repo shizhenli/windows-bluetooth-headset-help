@@ -33,8 +33,6 @@ Disconnect the headset, wait five seconds, and reconnect. Open Sound settings an
 
 ## Rollback and recovery
 
-If you changed the Bluetooth service settings, return to More Bluetooth options > Services and restore the previous checkboxes. If audio still fails, remove the headset under Bluetooth & devices, then pair it again. For hands-on diagnosis,
+If you changed the Bluetooth service settings, return to More Bluetooth options > Services and restore the previous checkboxes. If audio still fails, remove the headset under Bluetooth & devices, then pair it again. For hands-on diagnosis, [ask for help](/#consult).
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).

@@ -30,8 +30,6 @@ After re-pairing, play a short system sound (Settings > System > Sound > More so
 ## Rollback note
 If audio worked before a recent driver or Windows update, open Device Manager > Sound, video and game controllers > your Bluetooth audio device > Properties > Driver > Roll Back Driver. Restart and retest.
 
-If the headset still stays silent,
+If the headset still stays silent, [ask for help](/#consult) with your exact Windows build and headset model.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your exact Windows build and headset model.

@@ -31,8 +31,6 @@ Play a local audio file for two minutes with the headset at least one meter from
 
 If updating the Bluetooth driver causes new problems, return to Device Manager, right-click the adapter, choose Properties > Driver > Roll Back Driver. If that option is unavailable, reinstall the previous driver from your manufacturer's site.
 
-If the stutter continues after these steps,
+If the stutter continues after these steps, [ask for help](/#consult) with your adapter model and Windows build.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your adapter model and Windows build.

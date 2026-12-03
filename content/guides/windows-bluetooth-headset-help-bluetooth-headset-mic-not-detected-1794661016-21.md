@@ -29,8 +29,6 @@ Open Settings > System > Sound > Input and speak into the mic. The test bar shou
 
 ## Rollback and recovery
 
-If you recently changed drivers or privacy settings, use Device Manager to roll back the audio driver (right-click > Properties > Driver > Roll back). If that's unavailable, unpair the headset, restart Windows, and pair it again. For persistent cases,
+If you recently changed drivers or privacy settings, use Device Manager to roll back the audio driver (right-click > Properties > Driver > Roll back). If that's unavailable, unpair the headset, restart Windows, and pair it again. For persistent cases, [ask for help](/#consult) with your exact Sound settings screenshot.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your exact Sound settings screenshot.

@@ -31,8 +31,6 @@ Play a short local audio file or use the Windows sound test under Settings > Sys
 
 If sound breaks after a driver or Windows update, open Device Manager > Audio inputs and outputs, right-click the headset, choose Properties > Driver > Roll Back Driver. If no rollback is available, uninstall the device and restart so Windows reinstalls it.
 
-If these steps do not restore audio,
+If these steps do not restore audio, [ask for help](/#consult) with your exact device names and what the test produced.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your exact device names and what the test produced.

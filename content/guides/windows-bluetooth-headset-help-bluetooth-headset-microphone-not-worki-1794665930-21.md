@@ -31,8 +31,6 @@ Open Settings > System > Sound > All sound devices > your headset microphone and
 
 If re-pairing or enabling the device causes audio output to stop, return to Device Manager, disable the microphone endpoint again, and re-pair the headset once more. This restores the previous output-only state so you can retry the steps in order.
 
-If the microphone still isn't available after these checks,
+If the microphone still isn't available after these checks, [ask for help](/#consult) with your device details.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your device details.

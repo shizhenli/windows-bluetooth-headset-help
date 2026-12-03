@@ -27,8 +27,6 @@ Open Sound > More sound settings > Playback, select the headset, click Test, and
 ## Rollback and recovery
 If you recently changed default devices, right-click the previous device in Playback and choose Set as Default Device to restore it. If the headset disappears entirely, remove it in Settings > Bluetooth & devices, then pair it again.
 
-If the meter still stays flat after these checks,
+If the meter still stays flat after these checks, [ask for help](/#consult) with your Sound panel screenshots.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your Sound panel screenshots.

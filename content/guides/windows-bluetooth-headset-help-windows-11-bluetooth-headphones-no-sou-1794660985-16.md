@@ -35,8 +35,6 @@ Play a short audio clip (e.g., a system sound or music). While it plays, open So
 
 If you recently installed a driver or Windows update, roll it back: Device Manager > Bluetooth > your headset > Properties > Driver > Roll Back Driver. If no rollback is available, unpair the headset, restart the PC, and pair it again.
 
-If these steps don't restore sound,
+If these steps don't restore sound, [ask for help](/#consult) with your specific device details.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your specific device details.

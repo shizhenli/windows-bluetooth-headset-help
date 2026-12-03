@@ -31,8 +31,6 @@ Go to Settings > Bluetooth & devices, remove the headset, then pair it again. Du
 
 Open Settings > System > Sound > Input and speak into the mic. The input level bar should move. If it stays flat, the microphone is still not being routed. As a rollback, you can re-enable any previously disabled audio device and set your original microphone as default to restore your prior setup.
 
-If the microphone still isn't available after these steps,
+If the microphone still isn't available after these steps, [ask for help](/#consult) with your device details.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your device details.

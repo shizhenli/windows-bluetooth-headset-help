@@ -35,8 +35,6 @@ Play a local audio file for two minutes. If the drops stop, the power or interfe
 
 If audio quality worsens after disabling enhancements, re-enable them in the same Properties dialog. If stuttering returns after a driver update, use Device Manager to roll back the Bluetooth driver.
 
-If the problem persists,
+If the problem persists, [ask for help](/#consult) with your adapter model and Windows build.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your adapter model and Windows build.

@@ -31,8 +31,6 @@ Go to Settings > System > Sound > Troubleshoot. Let it detect and apply fixes. R
 
 Play a short local audio file and watch the volume mixer. If the meter moves and you hear sound, the route is fixed. If the meter moves silently, test the headset on another device to isolate hardware.
 
-If these steps don't restore audio,
+If these steps don't restore audio, [ask for help](/#consult) with your Sound panel screenshots.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your Sound panel screenshots.

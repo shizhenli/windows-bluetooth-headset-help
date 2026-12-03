@@ -29,8 +29,6 @@ Set the headset as the default output device, play a local audio file for ten se
 
 ## Rollback if needed
 
-If the headset still stays silent, return to the Services tab and re-enable Hands-free Telephony, then remove and re-pair the headset. If the problem persists,
+If the headset still stays silent, return to the Services tab and re-enable Hands-free Telephony, then remove and re-pair the headset. If the problem persists, [ask for help](/#consult) with your device model and the Sound panel result.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your device model and the Sound panel result.

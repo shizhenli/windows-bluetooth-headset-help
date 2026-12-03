@@ -31,8 +31,6 @@ Play a local audio file or a system sound (Settings > System > Sound > More soun
 
 Open Device Manager, expand Bluetooth, right-click your adapter, and choose Properties > Driver. If Roll Back Driver is available, use it. Otherwise, uninstall the device (do not delete the driver) and restart—Windows will reinstall it. This is your recovery step if a recent update caused the silence.
 
-If these steps don't restore sound,
+If these steps don't restore sound, [ask for help](/#consult) with your exact adapter model and Windows build.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your exact adapter model and Windows build.

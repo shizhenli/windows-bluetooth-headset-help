@@ -30,8 +30,6 @@ Play a short local audio file. If sound comes through the headset, the fix holds
 ## Rollback note
 If re-pairing makes things worse, open Device Manager, right-click the headset, choose Properties > Driver, and select Roll Back Driver. If that option is unavailable, uninstall the device and restart so Windows reinstalls it.
 
-If the headset still connects silently after these checks,
+If the headset still connects silently after these checks, [ask for help](/#consult) with your Windows build and headset model.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your Windows build and headset model.

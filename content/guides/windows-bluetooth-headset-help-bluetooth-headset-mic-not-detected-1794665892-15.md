@@ -31,8 +31,6 @@ Open Settings > System > Sound > Input and speak into the mic. The input level b
 
 If the mic worked before a driver update, open Device Manager, right-click the audio device, choose Properties > Driver > Roll Back Driver. If rollback is unavailable, use System Restore to return to a prior working state.
 
-If these steps don't restore the microphone,
+If these steps don't restore the microphone, [ask for help](/#consult) with your device details.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your device details.

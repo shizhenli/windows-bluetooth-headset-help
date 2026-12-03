@@ -31,8 +31,6 @@ In Settings > Bluetooth & devices > Devices, remove the headset, then pair it ag
 
 Play a track or video for at least five minutes without touching the PC. The expected result is continuous audio with no gaps. If dropouts return, roll back the driver via Device Manager > Properties > Driver > Roll Back Driver, then retest.
 
-If the stutter persists after these steps,
+If the stutter persists after these steps, [ask for help](/#consult) with your adapter model and Windows build.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your adapter model and Windows build.

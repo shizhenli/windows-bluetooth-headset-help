@@ -31,8 +31,6 @@ Play a local audio file for two minutes with the headset at normal volume. If th
 
 If audio becomes unstable after changing the sample rate, return to the previous format in the same Properties > Advanced tab and click Restore Defaults. Power settings can be re-enabled the same way.
 
-If dropouts persist,
+If dropouts persist, [ask for help](/#consult).
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).

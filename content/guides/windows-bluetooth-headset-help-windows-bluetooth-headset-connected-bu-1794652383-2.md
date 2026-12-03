@@ -29,10 +29,8 @@ Use Settings > System > Sound > More sound settings, open the Playback tab, sele
 
 ## Rollback and recovery
 
-If you changed defaults and sound got worse, reopen Sound settings and restore the previous default output, then reconnect the headset. For persistent silence after these checks,
+If you changed defaults and sound got worse, reopen Sound settings and restore the previous default output, then reconnect the headset. For persistent silence after these checks, [ask for help](/#consult) with your device names and what the meters showed.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your device names and what the meters showed.
 
 A quick note on the **Windows Bluetooth Headset Connected but No Sound: Check Output and Mic** path: always verify the endpoint before reinstalling drivers.

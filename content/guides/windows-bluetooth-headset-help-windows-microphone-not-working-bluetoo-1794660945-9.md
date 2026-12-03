@@ -29,8 +29,6 @@ Open Settings > System > Sound > Input and speak into the mic; the test bar shou
 
 ## Rollback note
 
-If uninstalling the driver made things worse, open Device Manager, right-click the device, choose Properties > Driver > Roll Back Driver. If rollback is unavailable, re-pair the headset. For a guided diagnosis,
+If uninstalling the driver made things worse, open Device Manager, right-click the device, choose Properties > Driver > Roll Back Driver. If rollback is unavailable, re-pair the headset. For a guided diagnosis, [ask for help](/#consult).
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).

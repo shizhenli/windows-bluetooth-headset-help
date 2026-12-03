@@ -35,8 +35,6 @@ Play a short system sound from Settings > System > Sound > More sound settings >
 
 If uninstalling the device makes things worse, reopen Device Manager and choose Action > Scan for hardware changes, then re-pair the headset from Settings > Bluetooth & devices.  
 
-If the **windows bluetooth headset connected but no audio** issue persists after these checks,
+If the **windows bluetooth headset connected but no audio** issue persists after these checks, [ask for help](/#consult) with your Sound panel screenshot and headset model.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your Sound panel screenshot and headset model.

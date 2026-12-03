@@ -35,8 +35,6 @@ Open Voice Recorder or Sound Settings and speak into the mic. The input meter sh
 
 If re-pairing makes things worse, use Device Manager to roll back the Bluetooth adapter driver, or reinstall the previous driver version. Reboot and retest.
 
-If the meter still stays flat,
+If the meter still stays flat, [ask for help](/#consult) with your device status and error code.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your device status and error code.

@@ -37,8 +37,6 @@ Play a known audio file and watch the volume meter in Settings > System > Sound.
 
 ## Rollback note
 
-If changes make things worse, re-pair the headset and set the previous output device as default. For deeper diagnosis,
+If changes make things worse, re-pair the headset and set the previous output device as default. For deeper diagnosis, [ask for help](/#consult).
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).

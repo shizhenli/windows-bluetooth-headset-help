@@ -33,8 +33,6 @@ Play a short local audio file and watch the volume meter in Sound settings. If t
 
 ## Rollback note
 
-If re-pairing makes things worse, return to Bluetooth & devices, remove the device, and re-add it. Your previous pairing is not recoverable, but this restores a clean state. If the issue persists after these steps,
+If re-pairing makes things worse, return to Bluetooth & devices, remove the device, and re-add it. Your previous pairing is not recoverable, but this restores a clean state. If the issue persists after these steps, [ask for help](/#consult) with your exact device names and Windows build.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your exact device names and Windows build.

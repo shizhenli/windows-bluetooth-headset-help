@@ -33,8 +33,6 @@ If changes make things worse, return to Settings > System > Sound and reselect y
 
 ## Verification
 
-Play a short local audio file. If sound comes through both ears and the volume slider responds, the fix is confirmed. If silence persists,
+Play a short local audio file. If sound comes through both ears and the volume slider responds, the fix is confirmed. If silence persists, [ask for help](/#consult) with your exact device name and Windows build.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your exact device name and Windows build.

@@ -31,8 +31,6 @@ Open Voice Recorder and record five seconds while speaking. Play it back. If you
 
 If changes make output worse, reopen Sound settings and set your previous default devices back, then re-enable 'Allow applications to take exclusive control'. For persistent enumeration issues, remove the headset in Settings > Bluetooth & devices, then pair it again.
 
-If the mic still won't appear after these checks,
+If the mic still won't appear after these checks, [ask for help](/#consult) with your Sound panel screenshots.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your Sound panel screenshots.

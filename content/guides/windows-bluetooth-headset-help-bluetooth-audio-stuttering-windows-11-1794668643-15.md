@@ -29,8 +29,6 @@ In Device Manager, right-click your Bluetooth adapter and choose Update driver >
 
 ## Verification Test
 
-Play a local audio file (not streaming) for two minutes with the headset at normal volume. If the audio plays continuously without dropouts, the fix worked. If stuttering persists, test the headset with another device to rule out hardware failure. For further diagnosis,
+Play a local audio file (not streaming) for two minutes with the headset at normal volume. If the audio plays continuously without dropouts, the fix worked. If stuttering persists, test the headset with another device to rule out hardware failure. For further diagnosis, [ask for help](/#consult).
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).

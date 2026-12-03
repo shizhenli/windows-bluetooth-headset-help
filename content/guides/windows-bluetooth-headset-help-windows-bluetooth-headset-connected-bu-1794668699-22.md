@@ -35,8 +35,6 @@ Play a short audio clip or use the Windows sound test in Settings > System > Sou
 
 If audio still fails after re-pairing, open Device Manager, expand Bluetooth, right-click your headset adapter, and choose Properties > Driver > Roll Back Driver. This reverts to the previous driver if a recent update caused the silence.
 
-If these steps do not restore sound,
+If these steps do not restore sound, [ask for help](/#consult) with your exact device details.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your exact device details.

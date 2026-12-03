@@ -31,8 +31,6 @@ Open Voice Recorder and record a short clip while speaking. Play it back. If you
 
 If changes you made to enhancements or device properties didn't help, return those settings to their previous values before trying anything else, so you don't stack changes.
 
-If the **bluetooth headset microphone not working windows 11** issue persists after these checks,
+If the **bluetooth headset microphone not working windows 11** issue persists after these checks, [ask for help](/#consult).
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).

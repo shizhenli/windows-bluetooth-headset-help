@@ -31,8 +31,6 @@ Play a short local audio file. While it plays, open Sound settings and watch the
 
 If you changed default devices or disabled enhancements, note the original settings so you can restore them. Re-enable any disabled device before finishing.
 
-If these checks do not restore sound,
+If these checks do not restore sound, [ask for help](/#consult) with your Sound settings screenshot and headset model.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your Sound settings screenshot and headset model.

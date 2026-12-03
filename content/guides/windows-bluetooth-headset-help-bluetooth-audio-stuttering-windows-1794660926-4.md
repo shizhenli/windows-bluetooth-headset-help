@@ -29,8 +29,6 @@ In Device Manager, right-click the adapter and select Update driver > Search aut
 
 ## Verification test
 
-Play a local audio file for two minutes with the headset microphone active. If sound stays continuous, the fix worked. If it still drops,
+Play a local audio file for two minutes with the headset microphone active. If sound stays continuous, the fix worked. If it still drops, [ask for help](/#consult) with your adapter model and driver version.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your adapter model and driver version.

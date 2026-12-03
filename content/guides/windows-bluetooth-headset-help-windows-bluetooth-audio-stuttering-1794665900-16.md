@@ -33,8 +33,6 @@ Play a local audio file for two minutes with the microphone idle, then repeat wh
 
 ## Rollback note
 
-If audio quality worsens after lowering the format, return to the previous Default Format value and re-enable enhancements. For further diagnosis,
+If audio quality worsens after lowering the format, return to the previous Default Format value and re-enable enhancements. For further diagnosis, [ask for help](/#consult).
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).

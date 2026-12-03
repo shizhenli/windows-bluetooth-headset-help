@@ -29,8 +29,6 @@ Play a local audio file for two minutes with the headset mic disabled. If the dr
 
 ## Rollback note
 
-If you changed the default format, return to the original value. If disabling the mic caused problems, re-enable it in the Recording tab. For further diagnosis,
+If you changed the default format, return to the original value. If disabling the mic caused problems, re-enable it in the Recording tab. For further diagnosis, [ask for help](/#consult).
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).

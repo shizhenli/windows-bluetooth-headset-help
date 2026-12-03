@@ -31,8 +31,6 @@ Visit your PC manufacturer's support site and download the latest Bluetooth driv
 
 Play a song or video for at least five minutes with the headset at normal distance. If the audio plays continuously without drops, the fix worked. If stuttering returns, try a different USB port for your Bluetooth dongle or test the headset with another device to isolate the PC.
 
-If these steps don't resolve it,
+If these steps don't resolve it, [ask for help](/#consult) for a targeted diagnosis.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) for a targeted diagnosis.

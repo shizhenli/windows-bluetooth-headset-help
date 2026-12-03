@@ -27,8 +27,6 @@ Open Settings > System > Sound > Input and speak while watching the input level 
 
 If changes made things worse, return to Device Manager, right-click the headset's audio entries, and choose Properties > Driver > Roll Back Driver. Re-pair the headset only after that, since removing it first can discard the rollback option.
 
-If the input device never appears,
+If the input device never appears, [ask for help](/#consult) with your Device Manager and Sound settings details.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your Device Manager and Sound settings details.

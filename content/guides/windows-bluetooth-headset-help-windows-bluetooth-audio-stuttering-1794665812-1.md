@@ -31,8 +31,6 @@ Go to Settings > System > Sound. Under Output, select your Bluetooth headset and
 
 Play a local audio file for two minutes with the headset within three feet of the PC. If the audio plays continuously without gaps, the fix worked. If dropouts persist, re-enable the power-saving option to return to your previous state, then try a different USB Bluetooth adapter or test the headset on another device to rule out hardware.
 
-If the problem continues after these steps,
+If the problem continues after these steps, [ask for help](/#consult) with your adapter model and Windows build.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your adapter model and Windows build.

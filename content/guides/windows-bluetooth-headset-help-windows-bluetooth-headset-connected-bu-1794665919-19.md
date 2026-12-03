@@ -31,8 +31,6 @@ Open Sound settings and use the test tone under Output. If you hear it, playback
 
 If changes made things worse, return to Sound and restore your previous default devices. In Device Manager, open the Bluetooth adapter and choose Roll Back Driver if a recent update caused the issue. Re-pair the headset only after the rollback, and note that removing the device clears its saved pairing.
 
-For a focused **Windows Bluetooth Headset Connected but No Sound: Check Output and Mic** diagnosis, work through these checks in order. If the headset still stays silent after the verification test,
+For a focused **Windows Bluetooth Headset Connected but No Sound: Check Output and Mic** diagnosis, work through these checks in order. If the headset still stays silent after the verification test, [ask for help](/#consult).
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).

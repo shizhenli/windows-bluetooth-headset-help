@@ -29,8 +29,6 @@ In the same Input screen, set the headset mic as default. Open Voice Recorder an
 
 ## Recovery note
 
-If changes make things worse, use Settings > System > Sound > Reset to restore default audio settings, then re-pair the headset. For a guided diagnosis,
+If changes make things worse, use Settings > System > Sound > Reset to restore default audio settings, then re-pair the headset. For a guided diagnosis, [ask for help](/#consult).
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).

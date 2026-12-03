@@ -31,8 +31,6 @@ A common cause of **windows bluetooth headset no sound** is a corrupted pairing.
 
 If re-pairing fails, roll back the Bluetooth driver: open Device Manager, expand Bluetooth, right-click your adapter, select Properties > Driver > Roll Back Driver. If that's unavailable, uninstall the device and restart—Windows will reinstall the driver automatically.
 
-If these steps don't restore sound,
+If these steps don't restore sound, [ask for help](/#consult) for a guided diagnosis.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) for a guided diagnosis.

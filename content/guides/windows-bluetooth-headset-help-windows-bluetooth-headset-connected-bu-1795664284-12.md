@@ -30,8 +30,6 @@ Play a short local audio file and watch the Sound settings meter. Then join a te
 ## Rollback note
 If uninstalling the adapter removed other Bluetooth devices, open Device Manager > Action > Scan for hardware changes, then re-pair them. System Restore can also revert driver changes.
 
-If the meters still stay flat,
+If the meters still stay flat, [ask for help](/#consult) with your Sound settings screenshot.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your Sound settings screenshot.

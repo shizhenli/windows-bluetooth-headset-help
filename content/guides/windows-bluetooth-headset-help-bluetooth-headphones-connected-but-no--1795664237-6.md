@@ -31,8 +31,6 @@ Play a short local audio file or use the Windows sound test under Sound > More s
 
 If re-pairing or switching profiles makes things worse, return to Settings > Bluetooth & devices and re-enable the previous default device. You can also use System Restore to undo recent audio driver changes.
 
-If the **bluetooth headphones connected but no sound windows 11** issue persists after these checks,
+If the **bluetooth headphones connected but no sound windows 11** issue persists after these checks, [ask for help](/#consult) with your device details.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your device details.

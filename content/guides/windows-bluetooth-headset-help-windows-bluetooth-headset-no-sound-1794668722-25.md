@@ -33,8 +33,6 @@ Play a short local audio file. Watch the volume meter in Settings > System > Sou
 
 ## Rollback Note
 
-If disabling Hands-free Telephony breaks your microphone, re-enable it in the same Services tab and use a separate microphone for calls. For personalized help,
+If disabling Hands-free Telephony breaks your microphone, re-enable it in the same Services tab and use a separate microphone for calls. For personalized help, [ask for help](/#consult).
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).

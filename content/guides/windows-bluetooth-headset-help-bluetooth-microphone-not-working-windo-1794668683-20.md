@@ -33,8 +33,6 @@ Open Voice Recorder and record a short clip. Play it back. If you hear your voic
 
 ## Rollback note
 
-If you changed exclusive mode or permissions and the mic stops working elsewhere, reverse the last change. If the problem persists,
+If you changed exclusive mode or permissions and the mic stops working elsewhere, reverse the last change. If the problem persists, [ask for help](/#consult) for a guided diagnosis.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) for a guided diagnosis.

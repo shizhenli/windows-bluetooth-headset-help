@@ -30,8 +30,6 @@ Play a short audio file or use the Test button in Sound settings. You should hea
 ## Rollback note
 If changes cause new problems, return to the Properties > Advanced tab and re-enable exclusive mode and enhancements. Then restart the Bluetooth service: press Win+R, type services.msc, find Bluetooth Support Service, and restart it.
 
-If the headset still stays silent after these steps,
+If the headset still stays silent after these steps, [ask for help](/#consult) for a guided diagnosis.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) for a guided diagnosis.

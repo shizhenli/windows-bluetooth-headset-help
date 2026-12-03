@@ -29,8 +29,6 @@ After re-pairing, return to Sound settings, set the headset as the default outpu
 
 ## Rollback note
 
-If disabling the device leaves no output at all, re-enable it in Device Manager before changing anything else. For a guided diagnosis,
+If disabling the device leaves no output at all, re-enable it in Device Manager before changing anything else. For a guided diagnosis, [ask for help](/#consult).
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).

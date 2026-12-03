@@ -35,8 +35,6 @@ Open Settings > System > Sound > Troubleshoot. Select your headset as the device
 
 If audio still fails, return to Sound settings, select your previous output device, and set it as default. Then remove the headset from Bluetooth devices and pair it again. This restores your prior working state before further changes.
 
-If these steps do not restore sound,
+If these steps do not restore sound, [ask for help](/#consult) with your exact device name and Windows build.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your exact device name and Windows build.

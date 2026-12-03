@@ -31,8 +31,6 @@ Open Settings > System > Sound > Input and speak into the mic. Watch the input l
 
 If a recent driver or Windows update caused this, open Device Manager, right-click the headset mic, choose Properties > Driver > Roll Back Driver. If rollback is unavailable, uninstall the device and restart; Windows will reinstall it. Re-pair the headset afterward if needed.
 
-If these steps don't restore the microphone,
+If these steps don't restore the microphone, [ask for help](/#consult) with your Sound settings and Device Manager details.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your Sound settings and Device Manager details.

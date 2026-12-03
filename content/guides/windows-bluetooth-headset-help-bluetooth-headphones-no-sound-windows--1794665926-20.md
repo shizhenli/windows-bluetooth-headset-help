@@ -35,8 +35,6 @@ Play a short audio file or use the Test button in the sound settings. You should
 
 If you changed any settings and the problem worsens, you can undo them by returning to the same screens and restoring the previous selections. For driver changes, use Device Manager to roll back the Bluetooth driver.
 
-If these steps don't resolve it,
+If these steps don't resolve it, [ask for help](/#consult) for further diagnosis.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) for further diagnosis.

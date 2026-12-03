@@ -29,8 +29,6 @@ Open Voice Recorder and record a short clip. Play it back. If you hear your voic
 
 ## Rollback note
 
-If you recently changed privacy settings, go to Settings > Privacy & security > Microphone and turn on microphone access for apps. If the issue started after a driver update, roll back the Bluetooth driver in Device Manager. For a guided diagnosis,
+If you recently changed privacy settings, go to Settings > Privacy & security > Microphone and turn on microphone access for apps. If the issue started after a driver update, roll back the Bluetooth driver in Device Manager. For a guided diagnosis, [ask for help](/#consult).
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult).

@@ -24,8 +24,6 @@ In Device Manager, expand Sound, video and game controllers, right-click your Bl
 ## Verify with a controlled test
 Play a local audio file for two minutes with no other Bluetooth devices active. If the drops stop, the fix worked. If they continue, roll back any recent Bluetooth or audio driver update in Device Manager > Properties > Driver > Roll Back Driver, or use System Restore to return to a point before the issue began.
 
-If the audio still cuts out after these steps,
+If the audio still cuts out after these steps, [ask for help](/#consult) with your adapter model and Windows build.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) with your adapter model and Windows build.

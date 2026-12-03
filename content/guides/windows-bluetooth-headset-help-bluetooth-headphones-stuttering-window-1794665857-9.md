@@ -29,11 +29,9 @@ In Device Manager, right-click your Bluetooth adapter and select Update driver >
 
 ## Verification Test
 
-Play a local audio file for five minutes with no other Bluetooth devices active. If the audio plays smoothly without cuts, the fix worked. If stuttering persists,
+Play a local audio file for five minutes with no other Bluetooth devices active. If the audio plays smoothly without cuts, the fix worked. If stuttering persists, [ask for help](/#consult) for a deeper hardware check.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) for a deeper hardware check.
 
 ## Rollback Note
 

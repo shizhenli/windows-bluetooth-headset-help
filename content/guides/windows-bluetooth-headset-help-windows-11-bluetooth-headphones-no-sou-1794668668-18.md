@@ -31,8 +31,6 @@ Play a short local audio file or use the Test button in Sound settings. If you h
 
 If disabling the Headset profile causes your microphone to stop working in calls, re-enable it and instead set Headphones as the default playback device while leaving Headset for communication. You can reverse any change here at any time.
 
-If the device still stays silent after these checks,
+If the device still stays silent after these checks, [ask for help](/#consult) and we will walk through the next diagnostic step.
 
 ![Windows sound settings showing a Bluetooth headset output and microphone](/images/service-detail-960.webp "Windows Bluetooth output and microphone check")
-
-[Ask for help](/#consult) and we will walk through the next diagnostic step.

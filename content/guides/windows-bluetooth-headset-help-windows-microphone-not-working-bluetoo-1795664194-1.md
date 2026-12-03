@@ -6,6 +6,7 @@ seo_description: "Fix the 'microphone not available' error on Windows 11 when yo
 keywords:
   - "windows microphone not working bluetooth"
 date: 2026-11-29T11:10:59+08:00
+lastmod: 2026-11-29T21:24:12+08:00
 publishDate: 2026-11-29T11:10:59+08:00
 draft: false
 categories:
