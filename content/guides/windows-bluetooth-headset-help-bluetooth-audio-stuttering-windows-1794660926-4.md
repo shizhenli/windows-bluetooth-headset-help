@@ -1,7 +1,7 @@
 ---
 title: "Bluetooth Audio Stuttering Windows: Stop the Cutting In and Out"
 description: "Stop Bluetooth audio stuttering on Windows 11. Follow these focused checks to fix audio cutting in and out during playback while your headset stays connected."
-seo_title: "Bluetooth Audio Stuttering Windows: Fix Audio Cutting In and Out"
+seo_title: "Bluetooth Audio Stuttering Windows: Stop the Cutting In and Out"
 seo_description: "Stop Bluetooth audio stuttering on Windows 11. Follow these focused checks to fix audio cutting in and out during playback while your headset stays connected."
 keywords:
   - "bluetooth audio stuttering windows"

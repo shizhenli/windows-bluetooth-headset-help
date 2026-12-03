@@ -1,7 +1,7 @@
 ---
 title: "Windows 11 Bluetooth Headphones Connected but Silent: Resolve the No-Sound State"
 description: "Windows 11 shows your Bluetooth headphones connected but no sound plays. Follow these focused checks to restore audio output without reinstalling drivers."
-seo_title: "Windows 11 No Sound Bluetooth Headphones: Fix Connected but Silent"
+seo_title: "Windows 11 Bluetooth Headphones Connected but Silent: Resolve the No-Sound State"
 seo_description: "Windows 11 shows your Bluetooth headphones connected but no sound plays. Follow these focused checks to restore audio output without reinstalling drivers."
 keywords:
   - "windows 11 no sound bluetooth headphones"

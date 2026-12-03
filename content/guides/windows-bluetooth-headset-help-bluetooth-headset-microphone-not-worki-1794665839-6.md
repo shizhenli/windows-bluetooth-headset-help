@@ -1,7 +1,7 @@
 ---
 title: "Bluetooth Headset Microphone Not Working Windows 11: When Apps Can't Select the Mic"
 description: "Apps can't select your Bluetooth headset microphone in Windows 11 even though audio output works? Follow these focused checks to restore the microphone."
-seo_title: "Bluetooth Headset Microphone Not Working Windows 11: Fix 'Microphone Not Available'"
+seo_title: "Bluetooth Headset Microphone Not Working Windows 11: When Apps Can't Select the Mic"
 seo_description: "Apps can't select your Bluetooth headset microphone in Windows 11 even though audio output works? Follow these focused checks to restore the microphone."
 keywords:
   - "bluetooth headset microphone not working windows 11"

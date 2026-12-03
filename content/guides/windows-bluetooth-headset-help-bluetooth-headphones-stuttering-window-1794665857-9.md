@@ -1,7 +1,7 @@
 ---
 title: "Bluetooth Headphones Stuttering Windows 11: Stop Audio Dropouts During Playback"
 description: "Stop Bluetooth headphones from stuttering on Windows 11. Follow these steps to fix audio cutting in and out during playback while the headset stays connected."
-seo_title: "Bluetooth Headphones Stuttering Windows 11: Fix Audio Dropouts"
+seo_title: "Bluetooth Headphones Stuttering Windows 11: Stop Audio Dropouts During Playback"
 seo_description: "Stop Bluetooth headphones from stuttering on Windows 11. Follow these steps to fix audio cutting in and out during playback while the headset stays connected."
 keywords:
   - "bluetooth headphones stuttering windows 11"

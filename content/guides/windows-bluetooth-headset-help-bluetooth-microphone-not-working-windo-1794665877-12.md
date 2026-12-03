@@ -1,7 +1,7 @@
 ---
 title: "Bluetooth Microphone Not Working Windows: Fix the 'Microphone Not Available' Step"
 description: "Windows 11 can't select your Bluetooth headset microphone even though audio output works? Follow these focused steps to resolve the 'microphone is not available' error and restore mic access."
-seo_title: "Bluetooth Microphone Not Working Windows: Fix 'Microphone Not Available'"
+seo_title: "Bluetooth Microphone Not Working Windows: Fix the 'Microphone Not Available' Step"
 seo_description: "Windows 11 can't select your Bluetooth headset microphone even though audio output works? Follow these focused steps to resolve the 'microphone is not available' error and restore mic access."
 keywords:
   - "bluetooth microphone not working windows"

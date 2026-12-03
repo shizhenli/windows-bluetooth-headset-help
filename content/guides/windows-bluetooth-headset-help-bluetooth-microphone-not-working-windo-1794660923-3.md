@@ -1,7 +1,7 @@
 ---
 title: "Bluetooth Microphone Not Working Windows: Fix the 'Microphone Not Available' Error"
 description: "Fix the Windows 11 'microphone not available' error when your Bluetooth headset mic won't appear in apps, even though audio output works."
-seo_title: "Bluetooth Microphone Not Working Windows: Fix 'Microphone Not Available'"
+seo_title: "Bluetooth Microphone Not Working Windows: Fix the 'Microphone Not Available' Error"
 seo_description: "Fix the Windows 11 'microphone not available' error when your Bluetooth headset mic won't appear in apps, even though audio output works."
 keywords:
   - "bluetooth microphone not working windows"

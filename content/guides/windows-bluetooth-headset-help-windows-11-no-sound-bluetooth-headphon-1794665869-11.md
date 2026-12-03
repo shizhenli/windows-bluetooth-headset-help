@@ -1,7 +1,7 @@
 ---
 title: "Windows 11 Bluetooth Headset Connected but Silent: Resolve the Output Device Conflict"
 description: "Your Bluetooth headset shows connected in Windows 11 but stays silent. Follow these focused checks to resolve the output device conflict and restore sound."
-seo_title: "Windows 11 No Sound Bluetooth Headphones: Fix Connected but Silent"
+seo_title: "Windows 11 Bluetooth Headset Connected but Silent: Resolve the Output Device Conflict"
 seo_description: "Your Bluetooth headset shows connected in Windows 11 but stays silent. Follow these focused checks to resolve the output device conflict and restore sound."
 keywords:
   - "windows 11 no sound bluetooth headphones"

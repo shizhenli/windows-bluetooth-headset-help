@@ -1,7 +1,7 @@
 ---
 title: "Silent Bluetooth Headset on Windows 11: Check the Output Device First"
 description: "Windows 11 shows your Bluetooth headset connected but silent? Follow these focused steps to check the output device, run a verification test, and restore sound."
-seo_title: "Bluetooth Headphones Connected but No Sound Windows 11: Output Device Fix"
+seo_title: "Silent Bluetooth Headset on Windows 11: Check the Output Device First"
 seo_description: "Windows 11 shows your Bluetooth headset connected but silent? Follow these focused steps to check the output device, run a verification test, and restore sound."
 keywords:
   - "bluetooth headphones connected but no sound windows 11"
