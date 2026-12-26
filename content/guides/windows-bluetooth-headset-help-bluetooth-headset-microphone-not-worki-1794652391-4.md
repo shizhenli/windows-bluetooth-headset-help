@@ -1,13 +1,13 @@
 ---
 title: "Bluetooth Headset Mic Not Detected on Windows 11: Repair Steps"
 description: "Diagnose why Windows 11 shows 'Microphone Not Available' for a Bluetooth headset, then repair the Hands-Free profile, privacy settings, and drivers safely."
-seo_title: "Bluetooth Headset Mic Not Detected on Windows 11: Repair Checklist"
+seo_title: "Bluetooth Headset Mic Not Working on Windows 11: Fix"
 seo_description: "Diagnose why Windows 11 shows 'Microphone Not Available' for a Bluetooth headset, then repair the Hands-Free profile, privacy settings, and drivers safely."
 keywords:
   - "bluetooth headset microphone not working windows 11"
 date: "2026-11-14T19:55:49+08:00"
 publishDate: "2026-11-14T19:55:49+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Audio Devices"

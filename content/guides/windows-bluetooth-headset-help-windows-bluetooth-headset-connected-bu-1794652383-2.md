@@ -1,13 +1,13 @@
 ---
 title: "Bluetooth Headset Connected to Windows 11 but Silent: Output and Mic Checks"
 description: "Diagnose a Windows 11 Bluetooth headset that shows connected but plays no audio. Verify the output device, test the mic, and roll back safely."
-seo_title: "Windows Bluetooth Headset Connected but No Sound: Output and Mic Fix"
+seo_title: "Bluetooth Headset Connected, No Sound on Windows 11"
 seo_description: "Diagnose a Windows 11 Bluetooth headset that shows connected but plays no audio. Verify the output device, test the mic, and roll back safely."
 keywords:
   - "Windows Bluetooth Headset Connected but No Sound: Check Output and Mic"
 date: "2026-11-14T19:55:49+08:00"
 publishDate: "2026-11-14T19:55:49+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Audio Devices"
